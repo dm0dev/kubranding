@@ -17,8 +17,8 @@
     {
       "customType": "regex",
       "description": "Track container base images in Containerfile",
-      "fileMatch": [
-        "(^|/)Containerfile$"
+      "managerFilePatterns": [
+        "/(^|/)Containerfile$/"
       ],
       "matchStrings": [
         "FROM\\s+(?<depName>[^:\\s]+):(?<currentValue>[^\\s@]+)(?:@(?<currentDigest>sha256:[a-f0-9]+))?"
